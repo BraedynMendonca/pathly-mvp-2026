@@ -56,7 +56,7 @@ export default function Home() {
   };
 
   return (
-    <section className="grid gap-10 py-4 lg:grid-cols-[1.2fr_0.8fr] lg:items-center lg:gap-12">
+    <section className="grid gap-10 py-6 lg:grid-cols-[1.14fr_0.86fr] lg:items-start lg:gap-10">
       {isGenerating ? (
         <AiLoadingView
           mode="overlay"
@@ -65,13 +65,13 @@ export default function Home() {
         />
       ) : null}
 
-      <div className="space-y-6">
-        <span className="inline-flex rounded-full border border-brand/20 bg-brand-soft/80 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand">
-          AI-powered roadmap generator
+      <div className="space-y-7">
+        <span className="inline-flex rounded-full border border-brand/30 bg-brand-soft px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-brand">
+          AI Roadmap Generator
         </span>
 
-        <div className="space-y-3">
-          <h1 className="max-w-xl font-display text-4xl font-semibold tracking-tight text-text sm:text-5xl lg:text-6xl">
+        <div className="space-y-4">
+          <h1 className="max-w-xl font-display text-4xl font-semibold tracking-tight text-text sm:text-5xl lg:text-[3.45rem] lg:leading-[1.04]">
             Your roadmap to any goal.
           </h1>
           <p className="max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
@@ -81,16 +81,18 @@ export default function Home() {
           </p>
         </div>
 
-        <GoalInputForm
-          goal={goal}
-          onGoalChange={setGoal}
-          onSubmit={handleGenerate}
-          examples={exampleGoals}
-          isLoading={isGenerating}
-        />
+        <Card className="space-y-4 border-brand/15 p-4 sm:p-5">
+          <GoalInputForm
+            goal={goal}
+            onGoalChange={setGoal}
+            onSubmit={handleGenerate}
+            examples={exampleGoals}
+            isLoading={isGenerating}
+          />
+        </Card>
 
         {statusMessage ? (
-          <p className="rounded-lg bg-surface-strong px-3 py-2 text-sm text-muted">
+          <p className="rounded-xl border border-border/70 bg-surface-strong/80 px-3 py-2 text-sm text-muted">
             {statusMessage}
           </p>
         ) : null}
@@ -101,37 +103,37 @@ export default function Home() {
         </p>
       </div>
 
-      <Card className="space-y-6 border-brand/15 bg-gradient-to-br from-surface to-surface-strong/60 p-6 sm:p-8">
-        <h2 className="font-display text-2xl font-semibold text-text">
+      <Card className="space-y-6 border-border/80 bg-gradient-to-b from-surface to-surface-strong/55 p-6 sm:p-8">
+        <h2 className="font-display text-2xl font-semibold tracking-tight text-text">
           What you get instantly
         </h2>
         <ul className="space-y-3 text-sm text-muted">
-          <li className="rounded-xl border border-border/80 bg-surface px-3 py-2 text-text/90">
+          <li className="rounded-xl border border-border/85 bg-surface px-3 py-2.5 text-text/90">
             Structured phases from foundations to real-world execution
           </li>
-          <li className="rounded-xl border border-border/80 bg-surface px-3 py-2 text-text/90">
+          <li className="rounded-xl border border-border/85 bg-surface px-3 py-2.5 text-text/90">
             Ordered skills and topic checklists for every phase
           </li>
-          <li className="rounded-xl border border-border/80 bg-surface px-3 py-2 text-text/90">
+          <li className="rounded-xl border border-border/85 bg-surface px-3 py-2.5 text-text/90">
             Resource recommendations with links and descriptions
           </li>
-          <li className="rounded-xl border border-border/80 bg-surface px-3 py-2 text-text/90">
+          <li className="rounded-xl border border-border/85 bg-surface px-3 py-2.5 text-text/90">
             Timeline estimates and progress tracking that save locally
           </li>
         </ul>
 
         <div className="grid grid-cols-2 gap-3">
-          <div className="rounded-2xl border border-border/80 bg-surface px-3 py-3">
+          <div className="rounded-2xl border border-border/85 bg-surface px-3 py-3">
             <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">
               typical phases
             </p>
-            <p className="mt-1 text-xl font-bold text-text">4-6</p>
+            <p className="mt-1 text-xl font-bold tracking-tight text-text">4-6</p>
           </div>
-          <div className="rounded-2xl border border-border/80 bg-surface px-3 py-3">
+          <div className="rounded-2xl border border-border/85 bg-surface px-3 py-3">
             <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">
               generated format
             </p>
-            <p className="mt-1 text-xl font-bold text-text">Structured</p>
+            <p className="mt-1 text-xl font-bold tracking-tight text-text">Structured</p>
           </div>
         </div>
       </Card>

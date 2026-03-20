@@ -13,14 +13,14 @@ interface SavedPathsListProps {
 export function SavedPathsList({ paths, progressMap }: SavedPathsListProps) {
   if (paths.length === 0) {
     return (
-      <Card className="space-y-2 p-8 text-center">
+      <Card className="space-y-3 p-8 text-center">
         <CardTitle className="text-xl">No saved paths yet</CardTitle>
         <CardDescription>
           Generate your first roadmap from the Pathly landing page.
         </CardDescription>
         <Link
           href="/"
-          className="mx-auto inline-flex rounded-xl bg-brand px-4 py-2 text-sm font-semibold text-brand-contrast transition hover:bg-brand-strong"
+          className="mx-auto inline-flex rounded-xl bg-gradient-to-r from-brand to-brand-strong px-4 py-2 text-sm font-semibold text-brand-contrast transition hover:brightness-110"
         >
           Build a roadmap
         </Link>
@@ -36,10 +36,10 @@ export function SavedPathsList({ paths, progressMap }: SavedPathsListProps) {
         const percentComplete = calculatePercentComplete(totalSkills, completedSkills);
 
         return (
-          <Card key={path.id} className="space-y-4">
+          <Card key={path.id} className="space-y-4 border-border/85">
             <div className="space-y-1">
               <CardTitle className="text-lg">{path.goal}</CardTitle>
-              <CardDescription>
+              <CardDescription className="text-sm">
                 {path.difficulty} | {path.estimatedDuration}
               </CardDescription>
             </div>
@@ -51,7 +51,7 @@ export function SavedPathsList({ paths, progressMap }: SavedPathsListProps) {
 
             <Link
               href={"/roadmap?id=" + path.id}
-              className="inline-flex rounded-lg border border-border px-3 py-2 text-sm font-semibold text-text transition hover:bg-surface-strong"
+              className="inline-flex rounded-lg border border-border px-3 py-2 text-sm font-semibold text-text transition hover:border-brand/35 hover:bg-surface-strong"
             >
               Open path
             </Link>

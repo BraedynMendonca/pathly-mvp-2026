@@ -51,16 +51,16 @@ export function AiLoadingView({
       className={cn(
         "relative overflow-hidden",
         mode === "overlay"
-          ? "fixed inset-0 z-50 grid place-items-center bg-[#06101f]/55 p-4 backdrop-blur-sm"
+          ? "fixed inset-0 z-50 grid place-items-center bg-[#071122]/58 p-4 backdrop-blur-sm"
           : "grid min-h-[55vh] place-items-center py-8",
       )}
     >
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="loading-orb-a absolute -left-20 top-10 h-72 w-72 rounded-full bg-brand/25 blur-3xl" />
-        <div className="loading-orb-b absolute -right-16 bottom-10 h-80 w-80 rounded-full bg-highlight/20 blur-3xl" />
+        <div className="loading-orb-a absolute -left-20 top-10 h-72 w-72 rounded-full bg-brand/22 blur-3xl" />
+        <div className="loading-orb-b absolute -right-16 bottom-10 h-80 w-80 rounded-full bg-highlight/18 blur-3xl" />
       </div>
 
-      <Card className="relative w-full max-w-xl space-y-5 border-border/70 bg-surface/92 p-6 shadow-2xl sm:p-8">
+      <Card className="relative w-full max-w-xl space-y-5 border-border/75 bg-surface/95 p-6 shadow-2xl sm:p-8">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand">
           Pathly AI is working
         </p>
@@ -72,7 +72,7 @@ export function AiLoadingView({
           <p className="text-sm leading-relaxed text-muted">{subtitle}</p>
         </div>
 
-        <div className="rounded-xl border border-border/80 bg-surface-strong/70 px-4 py-3">
+        <div className="rounded-xl border border-border/80 bg-surface-strong/78 px-4 py-3">
           <p className="loading-shimmer bg-gradient-to-r from-brand via-highlight to-brand bg-clip-text text-sm font-semibold text-transparent">
             {statusMessages[statusIndex]}
           </p>

@@ -13,9 +13,9 @@ export default function DashboardPage() {
   const progressMap = useMemo(() => getProgressState(), []);
 
   return (
-    <section className="space-y-6">
-      <Card className="space-y-2">
-        <CardTitle className="text-2xl">Saved Roadmaps</CardTitle>
+    <section className="space-y-6 py-2">
+      <Card className="space-y-2 border-brand/15 bg-gradient-to-r from-surface to-brand-soft/25">
+        <CardTitle className="text-2xl tracking-tight">Saved Roadmaps</CardTitle>
         <CardDescription>
           Track your generated goals, monitor progress, and jump back into any
           roadmap instantly.

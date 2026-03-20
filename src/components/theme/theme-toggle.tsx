@@ -5,6 +5,7 @@ import { useTheme } from "@/components/theme/theme-provider";
 
 export function ThemeToggle() {
   const { theme, toggleTheme } = useTheme();
+  const isLight = theme === "light";
 
   return (
     <Button
@@ -12,9 +13,9 @@ export function ThemeToggle() {
       size="sm"
       onClick={toggleTheme}
       aria-label="Toggle theme"
-      className="min-w-[88px]"
+      className="min-w-[102px]"
     >
-      {theme === "light" ? "Dark" : "Light"} mode
+      {isLight ? "Dark" : "Light"} mode
     </Button>
   );
 }

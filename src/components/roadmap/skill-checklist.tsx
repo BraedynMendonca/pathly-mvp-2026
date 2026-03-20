@@ -13,13 +13,13 @@ export function SkillChecklist({
   onToggleSkill,
 }: SkillChecklistProps) {
   return (
-    <ul className="space-y-2">
+    <ul className="space-y-2.5">
       {phase.skills.map((skill) => {
         const isChecked = completedSkillIds.includes(skill.id);
 
         return (
           <li key={skill.id}>
-            <label className="flex cursor-pointer items-start gap-2 rounded-lg px-2 py-1.5 transition hover:bg-surface-strong">
+            <label className="flex cursor-pointer items-start gap-2 rounded-lg border border-transparent px-2.5 py-2 transition hover:border-border/70 hover:bg-surface-strong/70">
               <input
                 type="checkbox"
                 checked={isChecked}
@@ -28,7 +28,7 @@ export function SkillChecklist({
               />
               <span
                 className={cn(
-                  "text-sm text-text",
+                  "text-sm leading-relaxed text-text",
                   isChecked && "text-muted line-through",
                 )}
               >

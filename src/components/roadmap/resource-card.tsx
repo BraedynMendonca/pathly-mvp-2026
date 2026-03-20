@@ -8,9 +8,11 @@ interface ResourceCardProps {
 
 export function ResourceCard({ resource }: ResourceCardProps) {
   return (
-    <Card className="h-full space-y-2 p-4">
+    <Card className="h-full space-y-2 border-border/85 bg-surface p-4">
       <div className="flex items-start justify-between gap-2">
-        <CardTitle className="text-base leading-tight">{resource.title}</CardTitle>
+        <CardTitle className="text-base leading-tight tracking-tight">
+          {resource.title}
+        </CardTitle>
         <Badge>{resource.type}</Badge>
       </div>
       <CardDescription className="text-sm leading-relaxed">

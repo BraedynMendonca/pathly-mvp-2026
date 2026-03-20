@@ -16,9 +16,9 @@ export function RefinePanel({
   isLoading = false,
 }: RefinePanelProps) {
   return (
-    <Card className="space-y-4 border-brand/15 bg-gradient-to-r from-surface to-brand-soft/20">
+    <Card className="space-y-4 border-brand/20 bg-gradient-to-r from-surface to-brand-soft/28">
       <div className="space-y-1">
-        <CardTitle>Regenerate or Refine</CardTitle>
+        <CardTitle className="tracking-tight">Regenerate or Refine</CardTitle>
         <CardDescription>
           Add constraints like &quot;30 minutes/day&quot;,
           &quot;beginner-friendly&quot;, or &quot;free resources&quot; and

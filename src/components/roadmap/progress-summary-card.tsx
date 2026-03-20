@@ -13,9 +13,9 @@ export function ProgressSummaryCard({
   percentComplete,
 }: ProgressSummaryCardProps) {
   return (
-    <Card className="space-y-4 border-highlight/25 bg-gradient-to-r from-surface to-highlight/5">
+    <Card className="space-y-4 border-highlight/25 bg-gradient-to-r from-surface to-highlight/12">
       <div className="space-y-1">
-        <CardTitle>Progress Tracking</CardTitle>
+        <CardTitle className="tracking-tight">Progress Tracking</CardTitle>
         <CardDescription>
           Keep momentum by checking off each completed skill.
         </CardDescription>

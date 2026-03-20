@@ -31,12 +31,12 @@ export default function RootLayout({
         <ThemeProvider>
           <div className="relative min-h-screen bg-bg text-text">
             <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
-              <div className="absolute -top-32 left-1/2 h-[28rem] w-[28rem] -translate-x-1/2 rounded-full bg-brand-soft/65 blur-3xl" />
-              <div className="absolute bottom-0 left-0 h-80 w-80 rounded-full bg-highlight/10 blur-3xl" />
-              <div className="absolute right-0 top-1/3 h-64 w-64 rounded-full bg-brand/15 blur-3xl" />
+              <div className="absolute -top-32 left-[15%] h-[30rem] w-[30rem] rounded-full bg-brand-soft/70 blur-3xl" />
+              <div className="absolute -top-24 right-[8%] h-[24rem] w-[24rem] rounded-full bg-highlight/12 blur-3xl" />
+              <div className="absolute bottom-[-9rem] left-1/2 h-[24rem] w-[24rem] -translate-x-1/2 rounded-full bg-brand/12 blur-3xl" />
             </div>
             <AppHeader />
-            <main className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
+            <main className="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
               {children}
             </main>
           </div>

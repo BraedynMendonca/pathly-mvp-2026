@@ -177,7 +177,7 @@ function RoadmapContent() {
   }
 
   return (
-    <section className="space-y-6">
+    <section className="space-y-6 pb-20">
       {isRegenerating ? (
         <AiLoadingView
           mode="overlay"
@@ -189,18 +189,21 @@ function RoadmapContent() {
       <GoalOverviewCard roadmap={roadmap} />
 
       {roadmap.refinementNotes && roadmap.refinementNotes.length > 0 ? (
-        <Card className="space-y-2 bg-brand-soft/40">
+        <Card className="space-y-2 border-brand/20 bg-brand-soft/55">
           <CardTitle className="text-base">Refinement updates</CardTitle>
           <ul className="space-y-1 text-sm text-muted">
             {roadmap.refinementNotes.map((note) => (
-              <li key={note}>- {note}</li>
+              <li key={note} className="flex gap-2">
+                <span className="mt-0.5 text-brand">•</span>
+                <span>{note}</span>
+              </li>
             ))}
           </ul>
         </Card>
       ) : null}
 
       {statusMessage ? (
-        <Card className="space-y-2 bg-surface-strong/70">
+        <Card className="space-y-2 bg-surface-strong/80">
           <CardTitle className="text-base">Generation status</CardTitle>
           <CardDescription>{statusMessage}</CardDescription>
         </Card>
@@ -223,7 +226,7 @@ function RoadmapContent() {
 
       <section className="space-y-4">
         <div>
-          <h2 className="font-display text-2xl font-semibold text-text">
+          <h2 className="font-display text-2xl font-semibold tracking-tight text-text">
             Roadmap Phases
           </h2>
           <p className="text-sm text-muted">

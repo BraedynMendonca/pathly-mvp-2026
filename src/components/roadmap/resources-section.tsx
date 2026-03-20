@@ -10,7 +10,9 @@ export function ResourcesSection({ roadmap }: ResourcesSectionProps) {
   return (
     <section className="space-y-4">
       <div>
-        <h2 className="font-display text-2xl font-semibold text-text">Resources</h2>
+        <h2 className="font-display text-2xl font-semibold tracking-tight text-text">
+          Resources
+        </h2>
         <p className="text-sm text-muted">
           Curated learning materials for each roadmap phase.
         </p>
@@ -18,7 +20,7 @@ export function ResourcesSection({ roadmap }: ResourcesSectionProps) {
 
       <div className="space-y-4">
         {roadmap.phases.map((phase) => (
-          <Card key={phase.id} className="space-y-4">
+          <Card key={phase.id} className="space-y-4 border-border/85">
             <div>
               <CardTitle className="text-lg">{phase.title}</CardTitle>
               <CardDescription>{phase.description}</CardDescription>

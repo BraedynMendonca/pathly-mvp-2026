@@ -26,8 +26,8 @@ export function GoalInputForm({
   };
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-3">
-      <div className="flex flex-col gap-3 sm:flex-row">
+    <form onSubmit={handleSubmit} className="space-y-4">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
         <Input
           value={goal}
           onChange={(event) => onGoalChange(event.target.value)}
@@ -39,7 +39,7 @@ export function GoalInputForm({
         <Button
           type="submit"
           size="lg"
-          className="sm:min-w-[190px]"
+          className="sm:min-w-[195px]"
           disabled={isLoading}
         >
           {isLoading ? "Generating..." : "Generate My Path"}
@@ -54,8 +54,9 @@ export function GoalInputForm({
             onClick={() => onGoalChange(example)}
             disabled={isLoading}
             className={cn(
-              "rounded-full border border-border bg-surface px-3 py-1.5 text-xs font-semibold text-muted transition hover:border-brand/30 hover:bg-brand-soft/50 hover:text-text disabled:cursor-not-allowed disabled:opacity-60",
-              goal === example && "border-brand/60 bg-brand-soft text-brand",
+              "rounded-full border border-border bg-surface px-3 py-1.5 text-xs font-semibold text-muted transition hover:border-brand/35 hover:bg-brand-soft hover:text-text disabled:cursor-not-allowed disabled:opacity-60",
+              goal === example &&
+                "border-brand/60 bg-brand-soft text-brand shadow-[0_10px_20px_-16px_rgba(10,102,209,0.85)]",
             )}
           >
             {example}

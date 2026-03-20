@@ -197,7 +197,7 @@ export function RoadmapChatbot({ roadmap }: RoadmapChatbotProps) {
   return (
     <div className="pointer-events-none fixed bottom-5 right-5 z-[70]">
       {isOpen ? (
-        <Card className="pointer-events-auto flex h-[78vh] w-[min(92vw,400px)] flex-col space-y-4 border-brand/20 bg-gradient-to-b from-surface to-brand-soft/10 p-4 shadow-[0_35px_80px_-45px_rgba(7,16,34,0.8)]">
+        <Card className="pointer-events-auto flex h-[78vh] w-[min(92vw,400px)] flex-col space-y-4 border-border/80 bg-gradient-to-b from-surface to-surface-strong/72 p-4 shadow-[0_35px_80px_-45px_rgba(7,16,34,0.8)]">
           <div className="flex items-start justify-between gap-3">
             <div className="space-y-1">
               <div className="flex items-center gap-2">
@@ -225,7 +225,7 @@ export function RoadmapChatbot({ roadmap }: RoadmapChatbotProps) {
                 key={prompt}
                 type="button"
                 onClick={() => void askQuestion(prompt)}
-                className="rounded-full border border-border bg-surface px-3 py-1.5 text-[11px] font-semibold text-muted transition hover:border-brand/40 hover:bg-brand-soft/60 hover:text-text"
+                className="rounded-full border border-border bg-surface px-3 py-1.5 text-[11px] font-semibold text-muted transition hover:border-brand/40 hover:bg-brand-soft hover:text-text"
                 disabled={isLoading}
               >
                 {prompt}
@@ -233,14 +233,14 @@ export function RoadmapChatbot({ roadmap }: RoadmapChatbotProps) {
             ))}
           </div>
 
-          <div className="min-h-0 flex-1 space-y-3 overflow-y-auto rounded-2xl border border-border bg-surface/85 p-3">
+          <div className="min-h-0 flex-1 space-y-3 overflow-y-auto rounded-2xl border border-border/85 bg-surface/92 p-3">
             {messages.map((message) => (
               <div key={message.id} className="space-y-2">
                 <div
                   className={
                     message.role === "assistant"
                       ? "mr-8 rounded-2xl border border-border bg-surface-strong px-3 py-2 text-sm text-text"
-                      : "ml-8 rounded-2xl bg-brand px-3 py-2 text-sm text-brand-contrast"
+                      : "ml-8 rounded-2xl bg-gradient-to-r from-brand to-brand-strong px-3 py-2 text-sm text-brand-contrast"
                   }
                 >
                   {message.content}
@@ -306,7 +306,7 @@ export function RoadmapChatbot({ roadmap }: RoadmapChatbotProps) {
         <button
           type="button"
           onClick={() => setIsOpen(true)}
-          className="pointer-events-auto group flex items-center gap-2 rounded-full border border-brand/25 bg-gradient-to-r from-brand to-brand-strong px-4 py-3 text-sm font-semibold text-brand-contrast shadow-[0_24px_45px_-22px_rgba(19,89,232,0.9)] transition hover:brightness-110"
+          className="pointer-events-auto group flex items-center gap-2 rounded-full border border-brand/35 bg-gradient-to-r from-brand to-brand-strong px-4 py-3 text-sm font-semibold text-brand-contrast shadow-[0_24px_45px_-22px_rgba(10,102,209,0.9)] transition hover:brightness-110"
           aria-label="Open chatbot"
         >
           <span className="grid h-7 w-7 place-content-center rounded-full bg-brand-contrast/15 text-xs">
