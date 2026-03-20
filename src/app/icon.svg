@@ -1,0 +1,15 @@
+<svg width="64" height="64" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pathly-bg-icon" x1="28" y1="24" x2="230" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D0E12"/>
+      <stop offset="1" stop-color="#1A1D25"/>
+    </linearGradient>
+    <linearGradient id="pathly-accent-icon" x1="70" y1="62" x2="168" y2="198" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4DA3FF"/>
+      <stop offset="1" stop-color="#0071E3"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="216" height="216" rx="54" fill="url(#pathly-bg-icon)"/>
+  <path d="M78 56H122C152 56 172 75 172 103C172 130 152 149 123 149H110V198H78V56ZM121 121C134 121 140 114 140 103C140 91 133 84 120 84H110V121H121Z" fill="url(#pathly-accent-icon)"/>
+  <path d="M110 149L188 70V102L132 158L110 149Z" fill="#9BCCFF" fill-opacity="0.9"/>
+</svg>

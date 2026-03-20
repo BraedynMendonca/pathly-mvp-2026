@@ -1,0 +1,18 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lp-bg" x1="32" y1="24" x2="232" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2D7BFF"/>
+      <stop offset="1" stop-color="#0E49C8"/>
+    </linearGradient>
+    <linearGradient id="lp-road" x1="74" y1="60" x2="166" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D9E7FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="20" y="20" width="216" height="216" rx="54" fill="url(#lp-bg)"/>
+  <rect x="32" y="32" width="192" height="192" rx="42" stroke="white" stroke-opacity="0.16" stroke-width="4"/>
+
+  <path d="M82 60H114V126L170 66H198L138 132H198V160H114V196H82V60Z" fill="url(#lp-road)"/>
+  <path d="M82 60H114V196H82V60Z" fill="#EAF1FF" fill-opacity="0.9"/>
+</svg>
